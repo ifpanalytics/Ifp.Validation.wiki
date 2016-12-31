@@ -1,7 +1,7 @@
 # Ifp.Validation Namespace
  
 
-\[Missing <summary> documentation for "N:Ifp.Validation"\]
+The ifp.Validation namespace contains all the classes for the Ifp.Validation library
 
 
 ## Classes
