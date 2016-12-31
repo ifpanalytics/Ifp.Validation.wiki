@@ -16,7 +16,8 @@ Base class for validators. Those validators usually don't perform validations on
 
 ## Interfaces
 &nbsp;<table><tr><th></th><th>Interface</th><th>Description</th></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="ca6e6c07-52b0-4651-115d-17ce56a64e79">IValidationRule(T)</a></td><td>
-Classes that validate other objects should implement this interface. Classes that implement this interface can be combined to rules sets by the <a href="4b2791be-1b21-e887-31df-4c78899a7fa5">RuleBasedValidator(T)</a>.</td></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="969daa1b-1461-94ea-de5b-490b353158fe">IValidationSummaryPresentationService</a></td><td></td></tr></table>
+Classes that validate other objects should implement this interface. Classes that implement this interface can be combined to rules sets by the <a href="4b2791be-1b21-e887-31df-4c78899a7fa5">RuleBasedValidator(T)</a>.</td></tr><tr><td>![Public interface](media/pubinterface.gif "Public interface")</td><td><a href="969daa1b-1461-94ea-de5b-490b353158fe">IValidationSummaryPresentationService</a></td><td>
+Interface for services that can show a <a href="d0f4b3a6-0b38-418b-c680-f7fc33de630b">ValidationSummary</a> as a dialog to the user. This library does not include an implementation of such a service. A WPF specific implementation can be found in the <a href="https://github.com/ifpanalytics/Ifp.Validation.WPF" target="_blank">Ifp.Validation.WPF</a> package.</td></tr></table>
 
 ## Delegates
 &nbsp;<table><tr><th></th><th>Delegate</th><th>Description</th></tr><tr><td>![Public delegate](media/pubdelegate.gif "Public delegate")</td><td><a href="2f5fa053-91ad-b82e-c8e2-e1619abf4ec1">ValidationFunction(T)</a></td><td>
