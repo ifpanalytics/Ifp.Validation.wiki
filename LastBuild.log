@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2016.9.17.0" projectFile="C:\IFP\Ifp.Validation\Documentation\Ifp.Validation.shfbproj" started="02.01.2017 16:57:07">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2016.9.17.0" projectFile="C:\IFP\Ifp.Validation\Documentation\Ifp.Validation.shfbproj" started="02.01.2017 17:14:57">
 <buildStep step="Initializing">
 Finding tools...
 The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
@@ -29,74 +29,74 @@ Copying XML comments files
 </buildStep>
 <buildStep step="GenerateSharedContent">
 Generating shared content files (en-US, Englisch (USA))...
-    Last step completed in 00:00:00,0040
+    Last step completed in 00:00:00,0120
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00,0035
+    Last step completed in 00:00:00,0141
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
-[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateRefInfo.proj]
-Der Buildvorgang wurde am 02.01.2017 16:57:08 gestartet.
+[C:\Windows\Microsoft.NET\Framework\v4.0.30319\MSBuild.exe - GenerateRefInfo.proj]
+Der Buildvorgang wurde am 02.01.2017 17:14:58 gestartet.
 Projekt &quot;C:\IFP\Ifp.Validation.wiki\Working\GenerateRefInfo.proj&quot; auf Knoten &quot;1&quot; (Standardziele).
-Die Projektdatei enth„lt ToolsVersion=&quot;12.0&quot;. Dieses Toolset ist m”glicherweise nicht bekannt oder nicht vorhanden. In diesem Fall k”nnen Sie das Problem m”glicherweise beheben, indem Sie die entsprechende Version von MSBuild installieren. Oder fr den Build wurde aufgrund der Richtlinie eine bestimmte ToolsVersion erzwungen. Das Projekt wird behandelt, als enthielte es ToolsVersion=&quot;4.0&quot;. Weitere Informationen finden Sie unter http://go.microsoft.com/fwlink/?LinkId=291333. 
+Die Projektdatei enth&#228;lt ToolsVersion=&quot;12.0&quot;. Dieses Toolset ist m&#246;glicherweise nicht bekannt oder nicht vorhanden. In diesem Fall k&#246;nnen Sie das Problem m&#246;glicherweise beheben, indem Sie die entsprechende Version von MSBuild installieren. Oder f&#252;r den Build wurde aufgrund der Richtlinie eine bestimmte ToolsVersion erzwungen. Das Projekt wird behandelt, als enthielte es ToolsVersion=&quot;4.0&quot;. Weitere Informationen finden Sie unter http://go.microsoft.com/fwlink/?LinkId=291333. 
 PrepareForBuild:
   Das Verzeichnis &quot;obj\Debug\&quot; wird erstellt.
 GenerateRefInfo:
   MRefBuilder (v2016.9.17.0)
-  Copyright &#184; 2006-2016, Microsoft Corporation, All Rights Reserved.
-  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Copyright &#169; 2006-2016, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#169; 2006-2016, Eric Woodruff, All Rights Reserved.
   No source code context base path specified.  Source context information is unavailable.
   Loaded 1 assemblies for reflection and 1 dependency assemblies.
   Wrote information on 1 namespaces, 18 types, and 72 members
   Die Datei wird von &quot;reflection.org&quot; in &quot;reflection.all&quot; kopiert.
   XslTransform (v2016.9.17.0)
-  Copyright &#184; 2006-2016, Microsoft Corporation, All Rights Reserved.
-  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Copyright &#169; 2006-2016, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#169; 2006-2016, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\MergeDuplicates.xsl&#39;.
 Die Erstellung von Projekt &quot;C:\IFP\Ifp.Validation.wiki\Working\GenerateRefInfo.proj&quot; ist abgeschlossen (Standardziele).
 
-Der Buildvorgang wurde erfolgreich ausgefhrt.
+Der Buildvorgang wurde erfolgreich ausgef&#252;hrt.
 
-Verstrichene Zeit 00:00:00.57
-    Last step completed in 00:00:00,6937
+Verstrichene Zeit 00:00:00.42
+    Last step completed in 00:00:00,5262
 </buildStep>
 <buildStep step="TransformReflectionInfo">
 Transforming reflection output...
-[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - TransformManifest.proj]
-Der Buildvorgang wurde am 02.01.2017 16:57:08 gestartet.
+[C:\Windows\Microsoft.NET\Framework\v4.0.30319\MSBuild.exe - TransformManifest.proj]
+Der Buildvorgang wurde am 02.01.2017 17:14:59 gestartet.
 Projekt &quot;C:\IFP\Ifp.Validation.wiki\Working\TransformManifest.proj&quot; auf Knoten &quot;1&quot; (Standardziele).
-Die Projektdatei enth„lt ToolsVersion=&quot;12.0&quot;. Dieses Toolset ist m”glicherweise nicht bekannt oder nicht vorhanden. In diesem Fall k”nnen Sie das Problem m”glicherweise beheben, indem Sie die entsprechende Version von MSBuild installieren. Oder fr den Build wurde aufgrund der Richtlinie eine bestimmte ToolsVersion erzwungen. Das Projekt wird behandelt, als enthielte es ToolsVersion=&quot;4.0&quot;. Weitere Informationen finden Sie unter http://go.microsoft.com/fwlink/?LinkId=291333. 
+Die Projektdatei enth&#228;lt ToolsVersion=&quot;12.0&quot;. Dieses Toolset ist m&#246;glicherweise nicht bekannt oder nicht vorhanden. In diesem Fall k&#246;nnen Sie das Problem m&#246;glicherweise beheben, indem Sie die entsprechende Version von MSBuild installieren. Oder f&#252;r den Build wurde aufgrund der Richtlinie eine bestimmte ToolsVersion erzwungen. Das Projekt wird behandelt, als enthielte es ToolsVersion=&quot;4.0&quot;. Weitere Informationen finden Sie unter http://go.microsoft.com/fwlink/?LinkId=291333. 
 TransformManifest:
   XslTransform (v2016.9.17.0)
-  Copyright &#184; 2006-2016, Microsoft Corporation, All Rights Reserved.
-  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Copyright &#169; 2006-2016, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#169; 2006-2016, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\ApplyVSDocModel.xsl&#39;.
   Die Datei wird von &quot;reflection.xml&quot; in &quot;reflection.nofilenames&quot; kopiert.
   XslTransform (v2016.9.17.0)
-  Copyright &#184; 2006-2016, Microsoft Corporation, All Rights Reserved.
-  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Copyright &#169; 2006-2016, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#169; 2006-2016, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\AddFilenames.xsl&#39;.
   XslTransform (v2016.9.17.0)
-  Copyright &#184; 2006-2016, Microsoft Corporation, All Rights Reserved.
-  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Copyright &#169; 2006-2016, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#169; 2006-2016, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\ReflectionToManifest.xsl&#39;.
 Die Erstellung von Projekt &quot;C:\IFP\Ifp.Validation.wiki\Working\TransformManifest.proj&quot; ist abgeschlossen (Standardziele).
 
-Der Buildvorgang wurde erfolgreich ausgefhrt.
+Der Buildvorgang wurde erfolgreich ausgef&#252;hrt.
 
-Verstrichene Zeit 00:00:00.37
-    Last step completed in 00:00:00,5005
+Verstrichene Zeit 00:00:00.33
+    Last step completed in 00:00:00,4229
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:00,0100
+    Last step completed in 00:00:00,0120
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
 No additional content to copy
-    Last step completed in 00:00:00,0000
+    Last step completed in 00:00:00,0020
 </buildStep>
 <buildStep step="MergeTablesOfContents">
 Merging conceptual and additional tables of contents...
@@ -104,45 +104,45 @@ Merging conceptual and additional tables of contents...
 </buildStep>
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file...
-[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateIntermediateTOC.proj]
-Der Buildvorgang wurde am 02.01.2017 16:57:09 gestartet.
+[C:\Windows\Microsoft.NET\Framework\v4.0.30319\MSBuild.exe - GenerateIntermediateTOC.proj]
+Der Buildvorgang wurde am 02.01.2017 17:14:59 gestartet.
 Projekt &quot;C:\IFP\Ifp.Validation.wiki\Working\GenerateIntermediateTOC.proj&quot; auf Knoten &quot;1&quot; (Standardziele).
-Die Projektdatei enth„lt ToolsVersion=&quot;12.0&quot;. Dieses Toolset ist m”glicherweise nicht bekannt oder nicht vorhanden. In diesem Fall k”nnen Sie das Problem m”glicherweise beheben, indem Sie die entsprechende Version von MSBuild installieren. Oder fr den Build wurde aufgrund der Richtlinie eine bestimmte ToolsVersion erzwungen. Das Projekt wird behandelt, als enthielte es ToolsVersion=&quot;4.0&quot;. Weitere Informationen finden Sie unter http://go.microsoft.com/fwlink/?LinkId=291333. 
+Die Projektdatei enth&#228;lt ToolsVersion=&quot;12.0&quot;. Dieses Toolset ist m&#246;glicherweise nicht bekannt oder nicht vorhanden. In diesem Fall k&#246;nnen Sie das Problem m&#246;glicherweise beheben, indem Sie die entsprechende Version von MSBuild installieren. Oder f&#252;r den Build wurde aufgrund der Richtlinie eine bestimmte ToolsVersion erzwungen. Das Projekt wird behandelt, als enthielte es ToolsVersion=&quot;4.0&quot;. Weitere Informationen finden Sie unter http://go.microsoft.com/fwlink/?LinkId=291333. 
 GenerateIntermediateTOC:
   XslTransform (v2016.9.17.0)
-  Copyright &#184; 2006-2016, Microsoft Corporation, All Rights Reserved.
-  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Copyright &#169; 2006-2016, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#169; 2006-2016, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\CreateVSToc.xsl&#39;.
 Die Erstellung von Projekt &quot;C:\IFP\Ifp.Validation.wiki\Working\GenerateIntermediateTOC.proj&quot; ist abgeschlossen (Standardziele).
 
-Der Buildvorgang wurde erfolgreich ausgefhrt.
+Der Buildvorgang wurde erfolgreich ausgef&#252;hrt.
 
-Verstrichene Zeit 00:00:00.11
+Verstrichene Zeit 00:00:00.07
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:00,2436
+    Last step completed in 00:00:00,1681
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
     sandcastle.config
-    Last step completed in 00:00:00,0390
+    Last step completed in 00:00:00,0630
 </buildStep>
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
 C:\IFP\Ifp.Validation.wiki\Working\sandcastle.config
   Updating reference topic configurations.
   No conceptual content.  Removing conceptual content components.
-    Last step completed in 00:00:00,0010
+    Last step completed in 00:00:00,0060
 </buildStep>
 <buildStep step="BuildTopics">
 Building help topics...
-[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - BuildTopics.proj]
-Der Buildvorgang wurde am 02.01.2017 16:57:09 gestartet.
+[C:\Windows\Microsoft.NET\Framework\v4.0.30319\MSBuild.exe - BuildTopics.proj]
+Der Buildvorgang wurde am 02.01.2017 17:14:59 gestartet.
 Projekt &quot;C:\IFP\Ifp.Validation.wiki\Working\BuildTopics.proj&quot; auf Knoten &quot;1&quot; (Standardziele).
-Die Projektdatei enth„lt ToolsVersion=&quot;12.0&quot;. Dieses Toolset ist m”glicherweise nicht bekannt oder nicht vorhanden. In diesem Fall k”nnen Sie das Problem m”glicherweise beheben, indem Sie die entsprechende Version von MSBuild installieren. Oder fr den Build wurde aufgrund der Richtlinie eine bestimmte ToolsVersion erzwungen. Das Projekt wird behandelt, als enthielte es ToolsVersion=&quot;4.0&quot;. Weitere Informationen finden Sie unter http://go.microsoft.com/fwlink/?LinkId=291333. 
+Die Projektdatei enth&#228;lt ToolsVersion=&quot;12.0&quot;. Dieses Toolset ist m&#246;glicherweise nicht bekannt oder nicht vorhanden. In diesem Fall k&#246;nnen Sie das Problem m&#246;glicherweise beheben, indem Sie die entsprechende Version von MSBuild installieren. Oder f&#252;r den Build wurde aufgrund der Richtlinie eine bestimmte ToolsVersion erzwungen. Das Projekt wird behandelt, als enthielte es ToolsVersion=&quot;4.0&quot;. Weitere Informationen finden Sie unter http://go.microsoft.com/fwlink/?LinkId=291333. 
 BuildTopics:
   BuildAssembler (v2016.9.17.0)
-  Copyright &#184; 2006-2016, Microsoft Corporation, All Rights Reserved.
-  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Copyright &#169; 2006-2016, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#169; 2006-2016, Eric Woodruff, All Rights Reserved.
   Loading configuration...
   Processing topics...
   Processed 122 topic(s)
@@ -150,10 +150,10 @@ BuildTopics:
   CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 1 of 30.
 Die Erstellung von Projekt &quot;C:\IFP\Ifp.Validation.wiki\Working\BuildTopics.proj&quot; ist abgeschlossen (Standardziele).
 
-Der Buildvorgang wurde erfolgreich ausgefhrt.
+Der Buildvorgang wurde erfolgreich ausgef&#252;hrt.
 
-Verstrichene Zeit 00:00:02.26
-    Last step completed in 00:00:02,4032
+Verstrichene Zeit 00:00:02.04
+    Last step completed in 00:00:02,1450
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
@@ -202,32 +202,32 @@ C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyle
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; C:\IFP\Ifp.Validation.wiki\Working\Output\Markdown\media\static.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; C:\IFP\Ifp.Validation.wiki\Working\Output\Markdown\media\xna.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; C:\IFP\Ifp.Validation.wiki\Working\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00,0360
+    Last step completed in 00:00:00,1160
 </buildStep>
 <buildStep step="GenerateHelpFormatTableOfContents">
 Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
-    Last step completed in 00:00:00,0000
+    Last step completed in 00:00:00,0010
 </buildStep>
 <buildStep step="GenerateHelpProject">
 Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
-    Last step completed in 00:00:00,0000
+    Last step completed in 00:00:00,0010
 </buildStep>
 <buildStep step="CompilingHelpFile">
 Generating markdown content...
-[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateMarkdownContent.proj]
-Die Projektdatei enth„lt ToolsVersion=&quot;12.0&quot;. Dieses Toolset ist m”glicherweise nicht bekannt oder nicht vorhanden. In diesem Fall k”nnen Sie das Problem m”glicherweise beheben, indem Sie die entsprechende Version von MSBuild installieren. Oder fr den Build wurde aufgrund der Richtlinie eine bestimmte ToolsVersion erzwungen. Das Projekt wird behandelt, als enthielte es ToolsVersion=&quot;4.0&quot;. Weitere Informationen finden Sie unter http://go.microsoft.com/fwlink/?LinkId=291333. 
+[C:\Windows\Microsoft.NET\Framework\v4.0.30319\MSBuild.exe - GenerateMarkdownContent.proj]
+Die Projektdatei enth&#228;lt ToolsVersion=&quot;12.0&quot;. Dieses Toolset ist m&#246;glicherweise nicht bekannt oder nicht vorhanden. In diesem Fall k&#246;nnen Sie das Problem m&#246;glicherweise beheben, indem Sie die entsprechende Version von MSBuild installieren. Oder f&#252;r den Build wurde aufgrund der Richtlinie eine bestimmte ToolsVersion erzwungen. Das Projekt wird behandelt, als enthielte es ToolsVersion=&quot;4.0&quot;. Weitere Informationen finden Sie unter http://go.microsoft.com/fwlink/?LinkId=291333. 
   Finished generating 122 topics
   Copying content to output folder...
   Finished copying 165 files
-    Last step completed in 00:00:00,4703
+    Last step completed in 00:00:00,3801
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00,0820
+    Last step completed in 00:00:00,1025
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 02.01.2017 16:57:12.  Total time: 00:00:04,9395
+Build completed successfully at 02.01.2017 17:15:02.  Total time: 00:00:04,6787
 
 </buildStep>
 </shfbBuild>
