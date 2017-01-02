@@ -32,4 +32,4 @@ The <a href="2f5fa053-91ad-b82e-c8e2-e1619abf4ec1">ValidationFunction(T)</a> del
 
 ## Enumerations
 &nbsp;<table><tr><th></th><th>Enumeration</th><th>Description</th></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="2d500863-230e-46d2-3607-df5a66bdcb7c">FailureSeverity</a></td><td>
-enumeration of predefined failure severities.</td></tr></table>&nbsp;
+An enumeration of predefined failure severities.</td></tr></table>&nbsp;
