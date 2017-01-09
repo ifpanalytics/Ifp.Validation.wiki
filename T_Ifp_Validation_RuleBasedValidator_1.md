@@ -1,0 +1,67 @@
+# RuleBasedValidator(*T*) Class
+ 
+
+A validator that takes a set of objects that implement the <a href="T_Ifp_Validation_IValidationRule_1">IValidationRule(T)</a> interface. Use the <a href="T_Ifp_Validation_ValidationRule_1">ValidationRule(T)</a> class or the <a href="T_Ifp_Validation_ValidationRuleDelegate_1">ValidationRuleDelegate(T)</a> class as base for the implementation of rules.
+
+
+## Inheritance Hierarchy
+<a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_Ifp_Validation_Validator_1">Ifp.Validation.Validator</a>(*T*)<br />&nbsp;&nbsp;&nbsp;&nbsp;Ifp.Validation.RuleBasedValidator(T)<br />
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 0.0.0.0
+
+## Syntax
+
+**C#**<br />
+``` C#
+public class RuleBasedValidator<T> : Validator<T>
+
+```
+
+**VB**<br />
+``` VB
+Public Class RuleBasedValidator(Of T)
+	Inherits Validator(Of T)
+```
+
+**C++**<br />
+``` C++
+generic<typename T>
+public ref class RuleBasedValidator : public Validator<T>
+```
+
+**F#**<br />
+``` F#
+type RuleBasedValidator<'T> =  
+    class
+        inherit Validator<'T>
+    end
+```
+
+
+#### Type Parameters
+&nbsp;<dl><dt>T</dt><dd>The type of the object to validate</dd></dl>&nbsp;
+The RuleBasedValidator(T) type exposes the following members.
+
+
+## Constructors
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Ifp_Validation_RuleBasedValidator_1__ctor">RuleBasedValidator(T)(IValidationRule(T)[])</a></td><td>
+Constructs a validator that applies the given validation rules to an object in the given order.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Ifp_Validation_RuleBasedValidator_1__ctor_1">RuleBasedValidator(T)(IEnumerable(IValidationRule(T)))</a></td><td>
+Constructs a validator that applies the given validation rules to an object in the given order.</td></tr></table>&nbsp;
+<a href="#rulebasedvalidator(*t*)-class">Back to Top</a>
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="P_Ifp_Validation_RuleBasedValidator_1_Rules">Rules</a></td><td>
+The rules passed in the constructor.</td></tr></table>&nbsp;
+<a href="#rulebasedvalidator(*t*)-class">Back to Top</a>
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/4k87zsw7" target="_blank">Finalize</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/zdee4b3y" target="_blank">GetHashCode</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/dfwy45w9" target="_blank">GetType</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/57ctke0a" target="_blank">MemberwiseClone</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="M_Ifp_Validation_RuleBasedValidator_1_ProcessValidations">ProcessValidations</a></td><td>
+Processes the <a href="P_Ifp_Validation_RuleBasedValidator_1_Rules">Rules</a> one after the other and stops if a rule returns a <a href="T_Ifp_Validation_ValidationOutcome">ValidationOutcome</a> with <a href="P_Ifp_Validation_ValidationSeverity_IsAnError">IsAnError</a> and <a href="P_Ifp_Validation_IValidationRule_1_CausesValidationProcessToStop">CausesValidationProcessToStop</a> both set to `true`.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2" target="_blank">ToString</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Ifp_Validation_RuleBasedValidator_1_Validate">Validate</a></td><td>
+Validates an object by applying the rules given in the constructor RuleBasedValidator(T) to the object in the order specified in the constructor./>
+ (Overrides <a href="M_Ifp_Validation_Validator_1_Validate">Validator(T).Validate(T)</a>.)</td></tr></table>&nbsp;
+<a href="#rulebasedvalidator(*t*)-class">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="N_Ifp_Validation">Ifp.Validation Namespace</a><br />
