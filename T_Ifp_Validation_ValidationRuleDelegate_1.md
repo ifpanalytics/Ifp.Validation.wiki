@@ -1,0 +1,66 @@
+# ValidationRuleDelegate(*T*) Class
+ 
+
+A class that takes a <a href="T_Ifp_Validation_ValidationFunction_1">ValidationFunction(T)</a> delegate to perform the validation. This allows to define a validation rule without the need to implement a class that derives from <a href="T_Ifp_Validation_ValidationRule_1">ValidationRule(T)</a>.
+
+
+## Inheritance Hierarchy
+<a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Ifp.Validation.ValidationRuleDelegate(T)<br />
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation.TestProxy (in Ifp.Validation.TestProxy.dll) Version: 0.0.0.0
+
+## Syntax
+
+**C#**<br />
+``` C#
+public class ValidationRuleDelegate<T> : IValidationRule<T>
+
+```
+
+**VB**<br />
+``` VB
+Public Class ValidationRuleDelegate(Of T)
+	Implements IValidationRule(Of T)
+```
+
+**C++**<br />
+``` C++
+generic<typename T>
+public ref class ValidationRuleDelegate : IValidationRule<T>
+```
+
+**F#**<br />
+``` F#
+type ValidationRuleDelegate<'T> =  
+    class
+        interface IValidationRule<'T>
+    end
+```
+
+
+#### Type Parameters
+&nbsp;<dl><dt>T</dt><dd>The type of the object to validate.</dd></dl>&nbsp;
+The ValidationRuleDelegate(T) type exposes the following members.
+
+
+## Constructors
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Ifp_Validation_ValidationRuleDelegate_1__ctor">ValidationRuleDelegate(T)(ValidationFunction(T))</a></td><td>
+Constructs a new ValidationRuleDelegate(T) object and takes a <a href="T_Ifp_Validation_ValidationFunction_1">ValidationFunction(T)</a> delegate that does the validation.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Ifp_Validation_ValidationRuleDelegate_1__ctor_1">ValidationRuleDelegate(T)(ValidationFunction(T), Boolean)</a></td><td>
+Constructs a new ValidationRuleDelegate(T) object and takes a <a href="T_Ifp_Validation_ValidationFunction_1">ValidationFunction(T)</a> delegate that does the validation.</td></tr></table>&nbsp;
+<a href="#validationruledelegate(*t*)-class">Back to Top</a>
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Ifp_Validation_ValidationRuleDelegate_1_CausesValidationProcessToStop">CausesValidationProcessToStop</a></td><td>
+Use the constructor <a href="M_Ifp_Validation_ValidationRuleDelegate_1__ctor_1">ValidationRuleDelegate(T)(ValidationFunction(T), Boolean)</a> to configure this property. Return true if the <a href="T_Ifp_Validation_RuleBasedValidator_1">RuleBasedValidator(T)</a> should not proceed validation tests in case this validation rule returns a <a href="T_Ifp_Validation_ValidationOutcome">ValidationOutcome</a> with <a href="P_Ifp_Validation_ValidationSeverity_IsAnError">IsAnError</a>. This is useful to prevent further processing of rules in cases where all the following rules will also fail. A typical use case is a check for `objectToValidate == null`.</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="P_Ifp_Validation_ValidationRuleDelegate_1_ValidationFunction">ValidationFunction</a></td><td>
+The <a href="T_Ifp_Validation_ValidationFunction_1">ValidationFunction(T)</a> passes to the constructor.</td></tr></table>&nbsp;
+<a href="#validationruledelegate(*t*)-class">Back to Top</a>
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/4k87zsw7" target="_blank">Finalize</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/zdee4b3y" target="_blank">GetHashCode</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/dfwy45w9" target="_blank">GetType</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/57ctke0a" target="_blank">MemberwiseClone</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2" target="_blank">ToString</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Ifp_Validation_ValidationRuleDelegate_1_ValidateObject">ValidateObject</a></td><td>
+Implements <a href="M_Ifp_Validation_IValidationRule_1_ValidateObject">ValidateObject(T)</a> by delegating to the validation function passed in the constructor.</td></tr></table>&nbsp;
+<a href="#validationruledelegate(*t*)-class">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="N_Ifp_Validation">Ifp.Validation Namespace</a><br />

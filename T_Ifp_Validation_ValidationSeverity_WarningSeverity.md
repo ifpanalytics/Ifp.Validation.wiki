@@ -1,0 +1,67 @@
+# ValidationSeverity.WarningSeverity Class
+ 
+
+A default severity. The ValidationSeverity.WarningSeverity indicates that an object violates a validation rule, but the user should # decide whether the process should be continued or canceled.
+
+
+## Inheritance Hierarchy
+<a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_Ifp_Validation_ValidationSeverity">Ifp.Validation.ValidationSeverity</a><br />&nbsp;&nbsp;&nbsp;&nbsp;Ifp.Validation.ValidationSeverity.WarningSeverity<br />
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation.TestProxy (in Ifp.Validation.TestProxy.dll) Version: 0.0.0.0
+
+## Syntax
+
+**C#**<br />
+``` C#
+public class WarningSeverity : ValidationSeverity
+```
+
+**VB**<br />
+``` VB
+Public Class WarningSeverity
+	Inherits ValidationSeverity
+```
+
+**C++**<br />
+``` C++
+public ref class WarningSeverity : public ValidationSeverity
+```
+
+**F#**<br />
+``` F#
+type WarningSeverity =  
+    class
+        inherit ValidationSeverity
+    end
+```
+
+The ValidationSeverity.WarningSeverity type exposes the following members.
+
+
+## Constructors
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Ifp_Validation_ValidationSeverity_WarningSeverity__ctor">ValidationSeverity.WarningSeverity</a></td><td>
+Initializes a new instance of the ValidationSeverity.WarningSeverity class</td></tr></table>&nbsp;
+<a href="#validationseverity.warningseverity-class">Back to Top</a>
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Ifp_Validation_ValidationSeverity_WarningSeverity_AllowsCancel">AllowsCancel</a></td><td>
+Returns `true` to enable cancellation.
+ (Overrides <a href="P_Ifp_Validation_ValidationSeverity_AllowsCancel">ValidationSeverity.AllowsCancel</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Ifp_Validation_ValidationSeverity_WarningSeverity_CausesCancel">CausesCancel</a></td><td>
+Returns `false` to allow continuation of the process.
+ (Overrides <a href="P_Ifp_Validation_ValidationSeverity_CausesCancel">ValidationSeverity.CausesCancel</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Ifp_Validation_ValidationSeverity_IsAnError">IsAnError</a></td><td>
+If `true` the severity will be treated as an error and will be presented to the user. This is true for all severities except <a href="P_Ifp_Validation_ValidationSeverity_Success">Success</a>.
+ (Inherited from <a href="T_Ifp_Validation_ValidationSeverity">ValidationSeverity</a>.)</td></tr><tr><td>![Protected property](media/protproperty.gif "Protected property")</td><td><a href="P_Ifp_Validation_ValidationSeverity_WarningSeverity_SeverityAsNumber">SeverityAsNumber</a></td><td>
+Returns `20`.
+ (Overrides <a href="P_Ifp_Validation_ValidationSeverity_SeverityAsNumber">ValidationSeverity.SeverityAsNumber</a>.)</td></tr></table>&nbsp;
+<a href="#validationseverity.warningseverity-class">Back to Top</a>
+
+## Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Ifp_Validation_ValidationSeverity_CompareTo">CompareTo</a></td><td>
+Implements <a href="http://msdn2.microsoft.com/en-us/library/4d7sx9hd" target="_blank">IComparable(T)</a>. Compares two <a href="T_Ifp_Validation_ValidationSeverity">ValidationSeverity</a> objects by delegating to <a href="P_Ifp_Validation_ValidationSeverity_SeverityAsNumber">SeverityAsNumber</a>.
+ (Inherited from <a href="T_Ifp_Validation_ValidationSeverity">ValidationSeverity</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/bsc2ak47" target="_blank">Equals</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/4k87zsw7" target="_blank">Finalize</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/zdee4b3y" target="_blank">GetHashCode</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/dfwy45w9" target="_blank">GetType</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Protected method](media/protmethod.gif "Protected method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/57ctke0a" target="_blank">MemberwiseClone</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2" target="_blank">ToString</a></td><td> (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr></table>&nbsp;
+<a href="#validationseverity.warningseverity-class">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="N_Ifp_Validation">Ifp.Validation Namespace</a><br />
