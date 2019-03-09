@@ -1,9 +1,9 @@
 # Validator(*T*).Validate Method 
  
 
-Validate a object and return the <a href="T_Ifp_Validation_ValidationOutcome">ValidationOutcome</a> objects wrapped in a <a href="T_Ifp_Validation_ValidationOutcome">ValidationOutcome</a>.
+Validate an object and return the <a href="T_Ifp_Validation_ValidationOutcome">ValidationOutcome</a> objects wrapped in a <a href="T_Ifp_Validation_ValidationOutcome">ValidationOutcome</a>.
 
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 
@@ -41,7 +41,10 @@ abstract Validate :
 &nbsp;<dl><dt>objectToValidate</dt><dd>Type: <a href="T_Ifp_Validation_Validator_1">*T*</a><br />The object to validate.</dd></dl>
 
 #### Return Value
-Type: <a href="T_Ifp_Validation_ValidationSummary">ValidationSummary</a><br />The <a href="T_Ifp_Validation_ValidationSummary">ValidationSummary</a> that wraps a several <a href="T_Ifp_Validation_ValidationOutcome">ValidationOutcome</a>.# The <a href="T_Ifp_Validation_ValidationSummary">ValidationSummary</a> can be used as a model that can be presented to the user.
+Type: <a href="T_Ifp_Validation_ValidationSummary">ValidationSummary</a><br />The <a href="T_Ifp_Validation_ValidationSummary">ValidationSummary</a> that wraps a several <a href="T_Ifp_Validation_ValidationOutcome">ValidationOutcome</a>. The <a href="T_Ifp_Validation_ValidationSummary">ValidationSummary</a> can be used as a model that can be presented to the user.
+
+#### Implements
+<a href="M_Ifp_Validation_IValidator_1_Validate">IValidator(T).Validate(T)</a><br />
 
 ## See Also
 

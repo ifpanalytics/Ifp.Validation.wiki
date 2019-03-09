@@ -6,7 +6,7 @@ Abstract base class for Validation outcomes returned by <a href="M_Ifp_Validatio
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Ifp.Validation.ValidationOutcome<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Ifp_Validation_ValidationOutcomeWithMessage">Ifp.Validation.ValidationOutcomeWithMessage</a><br />
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 

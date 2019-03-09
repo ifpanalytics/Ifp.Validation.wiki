@@ -3,7 +3,7 @@
 
 Static factory method for predefined <a href="T_Ifp_Validation_ValidationOutcome">ValidationOutcome</a> types. The predefined outcomes are described by the <a href="T_Ifp_Validation_FailureSeverity">FailureSeverity</a> enum.
 
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 

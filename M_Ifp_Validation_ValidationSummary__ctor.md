@@ -3,7 +3,7 @@
 
 Constructs an empty <a href="T_Ifp_Validation_ValidationSummary">ValidationSummary</a>.
 
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 

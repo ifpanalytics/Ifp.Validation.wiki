@@ -4,7 +4,7 @@
 Interface for services that can show a <a href="T_Ifp_Validation_ValidationSummary">ValidationSummary</a> as a dialog to the user. This library does not include an implementation of such a service. A WPF specific implementation can be found in the <a href="https://github.com/ifpanalytics/Ifp.Validation.WPF" target="_blank">Ifp.Validation.WPF</a> package.
 &nbsp;<table><tr><th>![Notes to Implementers](media/AlertNote.png) Notes to Implementers</th></tr><tr><td>Implementers of this interface should respect the <a href="P_Ifp_Validation_ValidationSummary_Severity">Severity</a> property by
 &nbsp;<dl><dt><a href="P_Ifp_Validation_ValidationSeverity_Information">Information</a></dt><dd>Present the outcome to the user and let the user proceed (e.g. by displaying a dialog with an OK button).</dd><dt><a href="P_Ifp_Validation_ValidationSeverity_Warning">Warning</a></dt><dd>Present the outcome to the user and let the user decide whether to proceed or to cancel. (e.g. by displaying a dialog with an OK and a Cancel button).</dd><dt><a href="P_Ifp_Validation_ValidationSeverity_Error">Error</a></dt><dd>Present the outcome to the user and only offer the option to cancel the process (e.g. by displaying a dialog with a disabled OK and an enabled Cancel button).</dd></dl></td></tr></table>&nbsp;
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 

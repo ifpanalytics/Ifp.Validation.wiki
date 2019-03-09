@@ -3,7 +3,7 @@
 
 Presents the outcome of a validation to the user if the <a href="P_Ifp_Validation_ValidationSummary_Severity">Severity</a> is <a href="P_Ifp_Validation_ValidationSeverity_Information">Information</a>, <a href="P_Ifp_Validation_ValidationSeverity_Warning">Warning</a> or <a href="P_Ifp_Validation_ValidationSeverity_Error">Error</a>.
 
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 

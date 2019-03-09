@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2018.12.10.0" projectFile="C:\IFP\Ifp.Validation\Documentation\Ifp.Validation.shfbproj" started="09.03.2019 14:07:33">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2018.12.10.0" projectFile="C:\IFP\Ifp.Validation\Documentation\Ifp.Validation.shfbproj" started="09.03.2019 14:18:26">
 <buildStep step="Initializing">
 Finding tools...
 The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
@@ -9,9 +9,6 @@ Locating components in the following folder(s):
     C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\
 Using framework reflection data for &#39;.NET Framework 4.5.2&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework&#39;
 Using presentation style &#39;Markdown&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown&#39;
-</buildStep>
-<buildStep step="ClearWorkFolder">
-Clearing working folder...
 -------------------------------
 Clearing any prior web/markdown output...
     Did not delete folder &#39;C:\IFP\Ifp.Validation.wiki\.git&#39; as it contains read-only or hidden folders/files
@@ -22,23 +19,23 @@ Source: C:\IFP\Ifp.Validation\Ifp.Validation\Ifp.Validation.csproj
     Found project &#39;C:\IFP\Ifp.Validation\Ifp.Validation\Ifp.Validation.csproj&#39;
 
 Parsing project files
-    Found assembly &#39;C:\IFP\Ifp.Validation\Ifp.Validation\bin\Debug\netstandard1.0\Ifp.Validation.dll&#39;
+    Found assembly &#39;C:\IFP\Ifp.Validation\Ifp.Validation\bin\Release\netstandard1.0\Ifp.Validation.dll&#39;
 
 Copying XML comments files
-    C:\IFP\Ifp.Validation\Ifp.Validation\bin\Debug\netstandard1.0\Ifp.Validation.xml -&gt; C:\IFP\Ifp.Validation.wiki\Working\Ifp.Validation.xml
+    C:\IFP\Ifp.Validation\Ifp.Validation\bin\Release\netstandard1.0\Ifp.Validation.xml -&gt; C:\IFP\Ifp.Validation.wiki\Working\Ifp.Validation.xml
 </buildStep>
 <buildStep step="GenerateSharedContent">
 Generating shared content files (en-US, Englisch (USA))...
-    Last step completed in 00:00:00,0080
+    Last step completed in 00:00:00,0000
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00,0080
+    Last step completed in 00:00:00,0000
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\MSBuild\15.0\Bin\MSBuild.exe - GenerateRefInfo.proj]
-Der Buildvorgang wurde am 09.03.2019 14:07:35 gestartet.
+Der Buildvorgang wurde am 09.03.2019 14:18:27 gestartet.
 Projekt &quot;C:\IFP\Ifp.Validation.wiki\Working\GenerateRefInfo.proj&quot; auf Knoten &quot;1&quot; (Standardziele).
 PrepareForBuild:
   Das Verzeichnis &quot;obj\Debug\&quot; wird erstellt.
@@ -48,19 +45,19 @@ GenerateRefInfo:
   Portions Copyright &#184; 2006-2018, Eric Woodruff, All Rights Reserved.
   No source code context base path specified.  Source context information is unavailable.
   Loaded 1 assemblies for reflection and 1 dependency assemblies.
-  Wrote information on 1 namespaces, 19 types, and 78 members
+  Wrote information on 1 namespaces, 22 types, and 88 members
   Die Datei wird von &quot;reflection.org&quot; in &quot;reflection.all&quot; kopiert.
   XslTransform (v2018.12.10.0)
   Copyright &#184; 2006-2018, Microsoft Corporation, All Rights Reserved.
   Portions Copyright &#184; 2006-2018, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\MergeDuplicates.xsl&#39;.
 Die Erstellung von Projekt &quot;C:\IFP\Ifp.Validation.wiki\Working\GenerateRefInfo.proj&quot; ist abgeschlossen (Standardziele).
-    Last step completed in 00:00:03,1949
+    Last step completed in 00:00:02,9652
 </buildStep>
 <buildStep step="TransformReflectionInfo">
 Transforming reflection output...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\MSBuild\15.0\Bin\MSBuild.exe - TransformManifest.proj]
-Der Buildvorgang wurde am 09.03.2019 14:07:38 gestartet.
+Der Buildvorgang wurde am 09.03.2019 14:18:30 gestartet.
 Projekt &quot;C:\IFP\Ifp.Validation.wiki\Working\TransformManifest.proj&quot; auf Knoten &quot;1&quot; (Standardziele).
 TransformManifest:
   XslTransform (v2018.12.10.0)
@@ -84,30 +81,31 @@ TransformManifest:
     Unique name M_Ifp_Validation_ValidationSummary__ctor_3 generated for M:Ifp.Validation.ValidationSummary.#ctor(System.Collections.Generic.IEnumerable{Ifp.Validation.ValidationOutcome})
     Unique name M_Ifp_Validation_ValidationSummary__ctor_4 generated for M:Ifp.Validation.ValidationSummary.#ctor(System.Collections.Generic.IEnumerable{Ifp.Validation.ValidationSummary})
     Unique name M_Ifp_Validation_ValidationSummaryBuilder_Append_1 generated for M:Ifp.Validation.ValidationSummaryBuilder.Append(Ifp.Validation.ValidationOutcome)
+    Unique name M_Ifp_Validation_ValidatorCombiner_1__ctor_1 generated for M:Ifp.Validation.ValidatorCombiner`1.#ctor(System.Collections.Generic.IEnumerable{Ifp.Validation.IValidator{`0}})
   XslTransform (v2018.12.10.0)
   Copyright &#184; 2006-2018, Microsoft Corporation, All Rights Reserved.
   Portions Copyright &#184; 2006-2018, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\ReflectionToManifest.xsl&#39;.
 Die Erstellung von Projekt &quot;C:\IFP\Ifp.Validation.wiki\Working\TransformManifest.proj&quot; ist abgeschlossen (Standardziele).
-    Last step completed in 00:00:00,6834
+    Last step completed in 00:00:00,5584
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:00,0169
+    Last step completed in 00:00:00,0249
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
 No additional content to copy
-    Last step completed in 00:00:00,0020
+    Last step completed in 00:00:00,0000
 </buildStep>
 <buildStep step="MergeTablesOfContents">
 Merging conceptual and additional tables of contents...
-    Last step completed in 00:00:00,0010
+    Last step completed in 00:00:00,0000
 </buildStep>
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\MSBuild\15.0\Bin\MSBuild.exe - GenerateIntermediateTOC.proj]
-Der Buildvorgang wurde am 09.03.2019 14:07:39 gestartet.
+Der Buildvorgang wurde am 09.03.2019 14:18:31 gestartet.
 Projekt &quot;C:\IFP\Ifp.Validation.wiki\Working\GenerateIntermediateTOC.proj&quot; auf Knoten &quot;1&quot; (Standardziele).
 GenerateIntermediateTOC:
   XslTransform (v2018.12.10.0)
@@ -116,24 +114,24 @@ GenerateIntermediateTOC:
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\CreateVSToc.xsl&#39;.
 Die Erstellung von Projekt &quot;C:\IFP\Ifp.Validation.wiki\Working\GenerateIntermediateTOC.proj&quot; ist abgeschlossen (Standardziele).
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:00,3211
+    Last step completed in 00:00:00,2748
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
     sandcastle.config
-    Last step completed in 00:00:00,0648
+    Last step completed in 00:00:00,0312
 </buildStep>
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
 C:\IFP\Ifp.Validation.wiki\Working\sandcastle.config
   Updating reference topic configurations.
   No conceptual content.  Removing conceptual content components.
-    Last step completed in 00:00:00,0050
+    Last step completed in 00:00:00,0156
 </buildStep>
 <buildStep step="BuildTopics">
 Building help topics...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\MSBuild\15.0\Bin\MSBuild.exe - BuildTopics.proj]
-Der Buildvorgang wurde am 09.03.2019 14:07:39 gestartet.
+Der Buildvorgang wurde am 09.03.2019 14:18:31 gestartet.
 Projekt &quot;C:\IFP\Ifp.Validation.wiki\Working\BuildTopics.proj&quot; auf Knoten &quot;1&quot; (Standardziele).
 BuildTopics:
   BuildAssembler (v2018.12.10.0)
@@ -141,16 +139,19 @@ BuildTopics:
   Portions Copyright &#184; 2006-2018, Eric Woodruff, All Rights Reserved.
   Loading configuration...
   Processing topics...
-  Processed 132 topic(s)
+BuildAssembler : warning : ShowMissingComponent: [M:Ifp.Validation.SubCollectionValidator`2.Validate(`0)] Missing &lt;returns&gt; documentation [C:\IFP\Ifp.Validation.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Ifp.Validation.ValidatorCombiner`1.Validate(`0)] Missing &lt;returns&gt; documentation [C:\IFP\Ifp.Validation.wiki\Working\BuildTopics.proj]
+  Processed 151 topic(s)
+  2 warning(s)
   CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 3 of 15.
   CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 2 of 30.
-  ResolveReferenceLinksComponent: 1 entries added to the MSDN content ID cache.  New cache size: 15 entries
+  ResolveReferenceLinksComponent: 1 entries added to the MSDN content ID cache.  New cache size: 16 entries
 Die Erstellung von Projekt &quot;C:\IFP\Ifp.Validation.wiki\Working\BuildTopics.proj&quot; ist abgeschlossen (Standardziele).
-    Last step completed in 00:00:05,7476
+    Last step completed in 00:00:06,1588
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
-    Last step completed in 00:00:00,0030
+    Last step completed in 00:00:00,0000
 </buildStep>
 <buildStep step="CopyStandardHelpContent">
 Copying standard help content...
@@ -195,7 +196,7 @@ C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyle
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; C:\IFP\Ifp.Validation.wiki\Working\Output\Markdown\media\static.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; C:\IFP\Ifp.Validation.wiki\Working\Output\Markdown\media\xna.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; C:\IFP\Ifp.Validation.wiki\Working\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00,1476
+    Last step completed in 00:00:00,1311
 </buildStep>
 <buildStep step="GenerateHelpFormatTableOfContents">
 Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
@@ -208,18 +209,18 @@ Executing informational Generate Help Project build step for plug-ins (not used 
 <buildStep step="CompilingHelpFile">
 Generating markdown content...
 [C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\MSBuild\15.0\Bin\MSBuild.exe - GenerateMarkdownContent.proj]
-  Finished generating 132 topics
+  Finished generating 151 topics
   Copying content to output folder...
-  Finished copying 175 files
-    Last step completed in 00:00:00,5749
+  Finished copying 194 files
+    Last step completed in 00:00:00,6084
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00,0602
+    Last step completed in 00:00:00,0690
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 09.03.2019 14:07:46.  Total time: 00:00:12,2671
+Build completed successfully at 09.03.2019 14:18:38.  Total time: 00:00:11,8682
 
 </buildStep>
 </shfbBuild>

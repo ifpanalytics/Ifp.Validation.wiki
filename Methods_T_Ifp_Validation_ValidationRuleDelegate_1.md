@@ -21,6 +21,12 @@ Returns a string that represents the current object.
 Implements <a href="M_Ifp_Validation_IValidationRule_1_ValidateObject">ValidateObject(T)</a> by delegating to the validation function passed in the constructor.</td></tr></table>&nbsp;
 <a href="#validationruledelegate(*t*)-methods">Back to Top</a>
 
+## Extension Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_Ifp_Validation_ValidationSummaryBuilderExtensions_ToValidator__1">ToValidator(T)</a></td><td>
+Converts a <a href="T_Ifp_Validation_IValidationRule_1">IValidationRule(T)</a> into an <a href="T_Ifp_Validation_IValidator_1">IValidator(T)</a>.
+ (Defined by <a href="T_Ifp_Validation_ValidationSummaryBuilderExtensions">ValidationSummaryBuilderExtensions</a>.)</td></tr></table>&nbsp;
+<a href="#validationruledelegate(*t*)-methods">Back to Top</a>
+
 ## See Also
 
 

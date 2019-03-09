@@ -3,7 +3,7 @@
 
 Constructor for the <a href="T_Ifp_Validation_CollectionValidator_1">CollectionValidator(T)</a> that takes a variable number of <a href="T_Ifp_Validation_IValidationRule_1">IValidationRule(T)</a> objects.
 
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 

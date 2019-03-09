@@ -3,7 +3,7 @@
 
 A <a href="T_Ifp_Validation_Validator_1">Validator(T)</a> that is applicable to an instance of *T*. This validator is applied to all objects in the <a href="http://msdn2.microsoft.com/en-us/library/9eekhta0" target="_blank">IEnumerable(T)</a> in the <a href="M_Ifp_Validation_CollectionValidator_1_ValidateCollection">ValidateCollection(IEnumerable(T))</a> method.
 
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 

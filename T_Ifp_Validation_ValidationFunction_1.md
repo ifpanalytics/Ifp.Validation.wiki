@@ -3,7 +3,7 @@
 
 The ValidationFunction(T) delegate defines a function that can validate another object. The signature is the same as in <a href="M_Ifp_Validation_IValidationRule_1_ValidateObject">ValidateObject(T)</a>.
 
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 

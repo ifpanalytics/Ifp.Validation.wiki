@@ -3,7 +3,7 @@
 
 Returns a number to allow comparison between <a href="T_Ifp_Validation_ValidationSeverity">validation severities</a>. This number is used by the <a href="T_Ifp_Validation_ValidationSummary">ValidationSummary</a> to calculate the <a href="P_Ifp_Validation_ValidationSummary_Severity">Severity</a> by looking for the highest severity of all <a href="T_Ifp_Validation_ValidationOutcome">ValidationOutcome</a>.
 
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 

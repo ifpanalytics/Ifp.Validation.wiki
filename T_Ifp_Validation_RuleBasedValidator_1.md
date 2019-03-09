@@ -6,7 +6,7 @@ A validator that takes a set of objects that implement the <a href="T_Ifp_Valida
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_Ifp_Validation_Validator_1">Ifp.Validation.Validator</a>(*T*)<br />&nbsp;&nbsp;&nbsp;&nbsp;Ifp.Validation.RuleBasedValidator(T)<br />
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 

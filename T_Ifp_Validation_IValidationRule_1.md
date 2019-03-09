@@ -3,7 +3,7 @@
 
 Classes that validate other objects should implement this interface. Classes that implement this interface can be combined to rules sets by the <a href="T_Ifp_Validation_RuleBasedValidator_1">RuleBasedValidator(T)</a>.
 
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 
@@ -43,6 +43,12 @@ Returns true if the <a href="T_Ifp_Validation_RuleBasedValidator_1">RuleBasedVal
 ## Methods
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Ifp_Validation_IValidationRule_1_ValidateObject">ValidateObject</a></td><td>
 Checks the *objectToValidate* and returns a <a href="T_Ifp_Validation_ValidationOutcome">ValidationOutcome</a>.</td></tr></table>&nbsp;
+<a href="#ivalidationrule(*t*)-interface">Back to Top</a>
+
+## Extension Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_Ifp_Validation_ValidationSummaryBuilderExtensions_ToValidator__1">ToValidator(T)</a></td><td>
+Converts a IValidationRule(T) into an <a href="T_Ifp_Validation_IValidator_1">IValidator(T)</a>.
+ (Defined by <a href="T_Ifp_Validation_ValidationSummaryBuilderExtensions">ValidationSummaryBuilderExtensions</a>.)</td></tr></table>&nbsp;
 <a href="#ivalidationrule(*t*)-interface">Back to Top</a>
 
 ## Remarks

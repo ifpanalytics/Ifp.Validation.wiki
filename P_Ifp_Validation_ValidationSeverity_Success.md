@@ -3,7 +3,7 @@
 
 One of the default severities. Returns a instance of <a href="T_Ifp_Validation_ValidationSeverity_SuccessSeverity">ValidationSeverity.SuccessSeverity</a>.
 
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 

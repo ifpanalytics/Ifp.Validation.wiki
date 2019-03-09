@@ -3,7 +3,7 @@
 
 Validates an object by applying the rules given in the constructor <a href="T_Ifp_Validation_RuleBasedValidator_1">RuleBasedValidator(T)</a> to the object in the order specified in the constructor./>
 
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 
@@ -43,6 +43,9 @@ override Validate :
 
 #### Return Value
 Type: <a href="T_Ifp_Validation_ValidationSummary">ValidationSummary</a><br />A <a href="T_Ifp_Validation_ValidationSummary">ValidationSummary</a> that contains the <a href="T_Ifp_Validation_ValidationOutcome">ValidationOutcome</a> of every applied <a href="T_Ifp_Validation_IValidationRule_1">IValidationRule(T)</a>.
+
+#### Implements
+<a href="M_Ifp_Validation_IValidator_1_Validate">IValidator(T).Validate(T)</a><br />
 
 ## See Also
 

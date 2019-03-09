@@ -3,7 +3,7 @@
 
 Constructs a new <a href="T_Ifp_Validation_ValidationRuleDelegate_1">ValidationRuleDelegate(T)</a> object and takes a <a href="T_Ifp_Validation_ValidationFunction_1">ValidationFunction(T)</a> delegate that does the validation.
 
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 

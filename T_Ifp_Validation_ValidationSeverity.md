@@ -3,7 +3,7 @@
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Ifp.Validation.ValidationSeverity<br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Ifp_Validation_ValidationSeverity_ErrorSeverity">Ifp.Validation.ValidationSeverity.ErrorSeverity</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Ifp_Validation_ValidationSeverity_InformationSeverity">Ifp.Validation.ValidationSeverity.InformationSeverity</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Ifp_Validation_ValidationSeverity_SuccessSeverity">Ifp.Validation.ValidationSeverity.SuccessSeverity</a><br />&nbsp;&nbsp;&nbsp;&nbsp;<a href="T_Ifp_Validation_ValidationSeverity_WarningSeverity">Ifp.Validation.ValidationSeverity.WarningSeverity</a><br />
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 

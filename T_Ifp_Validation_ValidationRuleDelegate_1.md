@@ -6,7 +6,7 @@ A class that takes a <a href="T_Ifp_Validation_ValidationFunction_1">ValidationF
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;Ifp.Validation.ValidationRuleDelegate(T)<br />
-**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.0.0
+**Namespace:**&nbsp;<a href="N_Ifp_Validation">Ifp.Validation</a><br />**Assembly:**&nbsp;Ifp.Validation (in Ifp.Validation.dll) Version: 1.4.0
 
 ## Syntax
 
@@ -69,6 +69,12 @@ Creates a shallow copy of the current <a href="http://msdn2.microsoft.com/en-us/
 Returns a string that represents the current object.
  (Inherited from <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">Object</a>.)</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Ifp_Validation_ValidationRuleDelegate_1_ValidateObject">ValidateObject</a></td><td>
 Implements <a href="M_Ifp_Validation_IValidationRule_1_ValidateObject">ValidateObject(T)</a> by delegating to the validation function passed in the constructor.</td></tr></table>&nbsp;
+<a href="#validationruledelegate(*t*)-class">Back to Top</a>
+
+## Extension Methods
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public Extension Method](media/pubextension.gif "Public Extension Method")</td><td><a href="M_Ifp_Validation_ValidationSummaryBuilderExtensions_ToValidator__1">ToValidator(T)</a></td><td>
+Converts a <a href="T_Ifp_Validation_IValidationRule_1">IValidationRule(T)</a> into an <a href="T_Ifp_Validation_IValidator_1">IValidator(T)</a>.
+ (Defined by <a href="T_Ifp_Validation_ValidationSummaryBuilderExtensions">ValidationSummaryBuilderExtensions</a>.)</td></tr></table>&nbsp;
 <a href="#validationruledelegate(*t*)-class">Back to Top</a>
 
 ## See Also
